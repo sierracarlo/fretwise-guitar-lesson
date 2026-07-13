@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FretWise — From Intermediate to Professional Lead Guitar</title>
+  <meta name="description" content="An interactive guitar theory course: scales, chords, modes, improvisation and professional lead guitar." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%234c8dff'/><circle cx='50' cy='50' r='16' fill='%230b0e14'/></svg>" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <button id="navToggle" class="nav-toggle" aria-label="Open course menu">☰</button>
+  <div id="scrim" class="scrim"></div>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-name">Fret<span>Wise</span></div>
+          <div class="brand-sub">Intermediate → Professional</div>
+        </div>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-head">
+          <span>Course progress</span>
+          <span id="progressLabel">0%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <nav id="nav" class="nav" aria-label="Lessons"></nav>
+    </aside>
+
+    <main id="main" class="main" tabindex="-1">
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+
+  <script src="assets/js/diagrams.js"></script>
+  <script src="assets/js/lessons.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
