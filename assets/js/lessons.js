@@ -1,5 +1,5 @@
 /* ============================================================
-   FretWise — course content
+   Portugese Band — course content
    Lessons are data. Rendering happens in app.js.
    Scale patterns are computed, never hand-typed, so every
    diagram is guaranteed correct.

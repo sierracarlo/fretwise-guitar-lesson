@@ -1,4 +1,4 @@
-# FretWise — Interactive Guitar Theory Course
+# Portugese Band — Interactive Guitar Theory Course
 
 Intermediate → professional lead guitar. 74 lessons across 13 parts, with interactive SVG fretboards (tap to hear notes), a clickable Circle of Fifths, quizzes, flashcards, and a localStorage progress tracker.
 

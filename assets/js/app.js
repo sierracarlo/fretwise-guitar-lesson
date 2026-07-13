@@ -1,5 +1,5 @@
 /* ============================================================
-   FretWise — application shell
+   Portugese Band — application shell
    Routing, sidebar, progress, quiz/flashcard engines, audio.
    ============================================================ */
 (function(){

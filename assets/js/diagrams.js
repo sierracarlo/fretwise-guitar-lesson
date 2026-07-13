@@ -1,5 +1,5 @@
 /* ============================================================
-   FretWise — SVG diagram engine
+   Portugese Band — SVG diagram engine
    Every diagram is generated from data. Degree colors are
    fixed course-wide:
    Root = blue, 3rd = green, 5th = orange, 7th = purple,
